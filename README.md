@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="https://pranataa-labs.github.io/portfolio/#" target="_blank"><img src="https://img.shields.io/badge/🌐_Portfolio-7E3FED?style=for-the-badge&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://pranataa-labs.github.io/Personal-Portfolio/" target="_blank"><img src="https://img.shields.io/badge/🌐_Portfolio-7E3FED?style=for-the-badge&logoColor=white" alt="Portfolio"/></a>
   <a href="mailto:pranatagaming375341@gmail.com"><img src="https://img.shields.io/badge/✉️_Email_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   <a href="https://github.com/pranataa-labs"><img src="https://img.shields.io/badge/🐙_GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
 </p>
@@ -57,13 +57,15 @@ Current Vibe: "100% vibe-coding, 50% refreshing the browser to see if the CSS be
 
 | Project | Description | Tech Stack |
 | :--- | :--- | :--- |
+| [**apex-gear**](https://github.com/pranataa-labs/apex-gear) | Sports equipment storefront with WhatsApp checkout & admin inventory | `Laravel Rust` `Inertia` `React` `Tailwind` |
+| [**Emeraude-Botanica**](https://github.com/pranataa-labs/Emeraude-Botanica) | Luxury skincare boutique & maison backoffice e-commerce | `React 19` `TypeScript` `Tailwind` |
+| [**Ohio-Caffe-Table-Menu**](https://github.com/pranataa-labs/Ohio-Caffe-Table-Menu) | Real-time QR table menu & cashier POS with pay-on-delivery flow | `Laravel` `React` `MySQL` |
+| [**Fleure-Flower**](https://github.com/pranataa-labs/Fleure-Flower) | Boutique florist store, checkout flow & admin management panel | `Laravel` `Tailwind` `MySQL` |
+| [**Cake-Luv**](https://github.com/pranataa-labs/Cake-Luv) | Patisserie e-commerce with Midtrans Snap checkout & Google OAuth | `Laravel` `Midtrans` `Tailwind` |
+| [**Eventix-Theatre**](https://github.com/pranataa-labs/Eventix-Theatre) | Modern event & ticketing management system | `Laravel` `Filament` `Midtrans` |
+| [**Cellar-Door-Bookstore**](https://github.com/pranataa-labs/Cellar-Door-Bookstore) | Dual-sided independent bookstore and press application | `React 19` `TypeScript` `Vite` |
 | [**Steganografi-Encryption**](https://github.com/pranataa-labs/Steganografi-Encryption) | AES-256-GCM encrypted LSB digital steganography & WhatsApp transmission analysis | `Python` `AES-256` `OpenCV` `Jupyter` |
-| [**XAU-Daily-Trading-Strategy**](https://github.com/pranataa-labs/XAU-Daily-Trading-Strategy) | Quantitative daily trading strategy for Gold (XAU/USD) capturing session volatility (+64.08R) | `Python` `Quantitative Trading` `Jupyter` |
-| [**Mosque-Management-System**](https://github.com/pranataa-labs/Mosque-Management-System) | Mosque community portal, transparent finance & prayer schedules | `Laravel` `Blade` `MySQL` |
-| [**Eventix-Theatre**](https://github.com/pranataa-labs/Eventix-Theatre) | Modern event & ticketing management system | `PHP` `Blade` `MySQL` |
-| [**Fleure-Flower**](https://github.com/pranataa-labs/Fleure-Flower) | Boutique florist store, checkout flow & admin management panel | `PHP` `Tailwind` `MySQL` |
-| [**Volatility & Trading Models**](https://github.com/pranataa-labs/CPI-Gold-Tail-Volatility-Forecasting) | CPI / FOMC Gold tail volatility forecasting & trading strategies | `Python` `Jupyter` `NLP` |
-| [**Indonesia-Mutual-Fund-Analytics**](https://github.com/pranataa-labs/Indonesia-Mutual-Fund-Analytics) | Institutional quantitative analytics & interactive dashboard for Indonesian mutual funds | `JavaScript` `Chart.js` `Data Analytics` |
+| [**Indonesia-Mutual-Fund-Analytics**](https://github.com/pranataa-labs/Indonesia-Mutual-Fund-Analytics) | Quantitative analytics & interactive dashboard for Indonesian mutual funds | `Python` `JavaScript` `Chart.js` |
 
 ---
 
